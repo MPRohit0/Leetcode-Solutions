@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0279-perfect-squares](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0357-count-numbers-with-unique-digits](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0412-fizz-buzz](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
@@ -475,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
