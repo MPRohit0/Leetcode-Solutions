@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2057-smallest-index-with-equal-value](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2295-replace-elements-in-an-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2347-best-poker-hand](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2295-replace-elements-in-an-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2347-best-poker-hand](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2347-best-poker-hand) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3731-find-missing-elements](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [2295-replace-elements-in-an-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Combinatorics
