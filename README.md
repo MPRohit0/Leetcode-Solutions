@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0551-student-attendance-record-i) |
 | [0647-palindromic-substrings](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0709-to-lower-case](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
 | [0824-goat-latin](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0824-goat-latin) |
 | [1143-longest-common-subsequence](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0500-keyboard-row](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0575-distribute-candies) |
+| [0771-jewels-and-stones](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2295-replace-elements-in-an-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
