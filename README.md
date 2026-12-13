@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0849-maximize-distance-to-closest-person](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0849-maximize-distance-to-closest-person) |
 | [0896-monotonic-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0896-monotonic-array) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1436-destination-city](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1436-destination-city) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1631-path-with-minimum-effort) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
 | [0824-goat-latin](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0824-goat-latin) |
 | [1143-longest-common-subsequence](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
+| [1436-destination-city](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1436-destination-city) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0575-distribute-candies](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0771-jewels-and-stones) |
+| [1436-destination-city](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1436-destination-city) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2295-replace-elements-in-an-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
