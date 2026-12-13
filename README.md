@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0500-keyboard-row](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0575-distribute-candies) |
 | [0746-min-cost-climbing-stairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0849-maximize-distance-to-closest-person](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0849-maximize-distance-to-closest-person) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0055-jump-game) |
+| [0561-array-partition](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0561-array-partition) |
 | [2864-maximum-odd-binary-number](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2864-maximum-odd-binary-number) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Math
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0506-relative-ranks](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0561-array-partition) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [3731-find-missing-elements](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
@@ -524,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0279-perfect-squares) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
