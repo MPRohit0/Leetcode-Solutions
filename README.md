@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0551-student-attendance-record-i) |
 | [0647-palindromic-substrings](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0709-to-lower-case](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0709-to-lower-case) |
+| [0824-goat-latin](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/0824-goat-latin) |
 | [1143-longest-common-subsequence](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MPRohit0/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
